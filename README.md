@@ -27,7 +27,7 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" alt="vscode" width="40" height="40"/> </a> 
 
  <!-- Cyber Security & Networking Tools -->
-  <a href="https://nmap.org/" target="_blank" rel="noreferrer"> <img src="assets/nmap-original.svg" alt="nmap" width="40" height="40"/> </a> 
+  <!-- <a href="https://nmap.org/" target="_blank" rel="noreferrer"> <img src="assets/nmap-original.svg" alt="nmap" width="40" height="40"/> </a> 
   <a href="https://www.wireshark.org/" target="_blank" rel="noreferrer"> <img src="assets/wireshark-original.svg" alt="wireshark" width="40" height="40"/> </a> 
   <a href="https://portswigger.net/burp" target="_blank" rel="noreferrer"> <img src="assets/burpsuite-original.svg" alt="burpsuite" width="40" height="40"/> </a> 
   <a href="https://www.metasploit.com/" target="_blank" rel="noreferrer"> <img src="assets/metasploit-original.svg" alt="metasploit" width="40" height="40"/> </a> 
@@ -43,7 +43,7 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=daykiller-viann&show_icons=true&locale=en&layout=compact" alt="daykiller-viann" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=daykiller-viann&show_icons=true&locale=en" alt="daykiller-viann" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=daykiller-viann&show_icons=true&locale=en" alt="daykiller-viann" /></p> --> 
 
 <!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=daykiller-viann&" alt="daykiller-viann" /></p> -->
 <div class="ctn" justify-content="space-between"
