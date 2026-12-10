@@ -8,7 +8,7 @@
 
 - 🔭 I'm currently working on **Computer Engineering and Networking Class Website**
 
-- 🌱 I'm currently learning **Networking,Mikrotik,Web Vulnerability,Web Application**
+- 🌱 I'm currently learning **Networking,Mikrotik,Web Vulnerability,Web Application,ESP32,AI**
 
 - 💬 Ask me about **Basic html,Command Line Interfaces**
 
